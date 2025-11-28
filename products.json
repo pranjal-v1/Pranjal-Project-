@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Premium Cotton T-Shirt",
+        "price": 1299,
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&fit=crop",
+        "description": "100% organic cotton, pre-shrunk, available in multiple sizes and colors."
+    },
+    {
+        "id": 2,
+        "title": "Slim Fit Denim Jeans",
+        "price": 2999,
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&fit=crop",
+        "description": "Stretch denim with modern slim fit. Reinforced stitching for durability."
+    },
+    {
+        "id": 3,
+        "title": "Performance Sneakers",
+        "price": 4999,
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&fit=crop",
+        "description": "Breathable mesh upper with responsive cushioning. Perfect for all-day comfort."
+    },
+    {
+        "id": 4,
+        "title": "Classic Aviator Sunglasses",
+        "price": 2499,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UI2z_a3VxcTUgEdXdZUQLWAmfTdUsl9a2A&s",
+        "description": "Timeless aviator design with UV protection and lightweight metal frame."
+    },
+    {
+        "id": 5,
+        "title": "Wireless Headphones",
+        "price": 7999,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&fit=crop",
+        "description": "Active noise cancellation, 30hr battery life, premium sound quality."
+    },
+    {
+        "id": 6,
+        "title": "Smart Watch Pro",
+        "price": 12999,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&fit=crop",
+        "description": "Health monitoring, GPS tracking, 7-day battery. Water resistant 50m."
+    }
+]
